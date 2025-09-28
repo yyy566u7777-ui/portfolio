@@ -1,0 +1,231 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background-color: #f8f7f7;
+  margin: 0;
+  color: #0b0b0b;
+  font-family:"Segoe UI", Tahoma, sans-serif;
+}
+
+header {
+  background: #f7aaa4;
+  color: rgb(246, 244, 244);
+  padding: 10px;
+  text-align: center;
+}
+
+ 
+.hero h1 {
+  font-size: 300px;
+  margin-bottom: 200px;
+}
+.hero p {
+  font-size: 200px;               /*hana*/
+  margin-bottom: 30px;
+}
+
+
+.btn:hover {
+  background: #f7aaa4;
+}
+
+.navbar{
+  background-color:#f7aaa4;
+  padding: 15px;
+ text-align:center;
+}
+
+.navbar ul {
+  list-style: none;
+  margin:0px;
+  padding: 0;
+}
+
+
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: rgb(247, 242, 242);
+  text-decoration: none;
+  font-weight: bolder;
+}
+
+.navbar ul li a.hover , 
+.navbar ul li a.active {
+  text-decoration: underline;
+}
+
+.login-container h2{
+  margin-bottom:22px;
+  color: #dbd1d0;
+}
+.login-container input{
+width: 50%;
+padding: 10px;
+margin: 10px 0;
+border: 1px solid #4e4c4c;
+border-radius: 50px;
+} .login-container button{
+  width: 50%;
+  padding: 10px;
+  background: #f7f4f4;
+  color: rgb(106, 105, 105);
+  border: 1px solid #4e4c4c;
+  border-radius: 100px;
+  cursor: pointer;
+  margin: 10px;
+} .login-container button:hover{
+background: #111111;
+}
+
+/* بانر */
+.banner {
+  background: url("../images/banner.jpg") no-repeat center center/cover;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(243, 236, 236);
+  text-shadow: 2px 2px 5px rgba(2,4,0,9.6);
+  font-size: 2rem;
+}
+
+/* المنتجات */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 0px;
+  padding: 7px;
+}
+
+.product-card {
+  background: rgb(246, 244, 244);
+  padding: 30px;
+  border-radius: 00px;
+  box-shadow: 100px 1px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+.thumbnails {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.thumbnails img {
+  width: 50px;
+  height: 70px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 7px solid transparent;
+}
+
+.thumbnails img:hover {
+  border: 2px solid  #f7aaa4;
+}
+
+button {
+  background: #f7aaa4;
+  color: rgb(231, 225, 225);
+  padding: 10px;
+  border: none;
+  border-radius: 2000px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e6e1e0;
+}
+
+/* الفيديو */
+.video-section {
+  text-align: center;
+  margin: 10px auto;
+}
+
+.video-section h2 {
+  margin-bottom: 15px;
+  color: #f7aaa4;
+}
+
+/* about */
+.about {
+  padding: 39px;
+  text-align: center;
+  
+}
+
+.about img {
+  max-width: 190px;
+  margin-top: 30px;
+  border-radius: 30px;
+}
+
+/* contact */
+.contact {
+  padding: 30px;
+  text-align: center;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* login */
+
+footer {
+  background:  #f7aaa4;
+  color: rgb(230, 221, 221);
+  text-align: center;
+  padding: 10px;
+  position:fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+
+.hero-content {
+  padding: 30px;
+  border-radius: 10px;
+}
+
+
+.hero h1 {
+  font-size: 10px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 10px;
+  margin-bottom: 100px;
+}
+
+
+
+
